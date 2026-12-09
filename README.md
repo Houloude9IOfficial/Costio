@@ -1,7 +1,7 @@
 # Costio
 
-<div style="text-align: center;">
-<img src="preview.gif" alt="Costio Preview" width="400" style="border-radius: 10px;"/>
+<div style="text-align: center;" align="center">
+<img src="preview.gif" alt="Costio Preview" align="center" width="400" style="border-radius: 10px;"/>
 </div>
 
 Costio is a simple script built in C++ that calculates the total cost of any item or service and
