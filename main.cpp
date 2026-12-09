@@ -11,6 +11,18 @@
 #include <utility>
 using namespace std;
 
+float clearConsole(bool full, int lines) {
+    if (full) {
+        for (int i = 0; i < 500; i = i + 1) {
+            cout << endl;
+        }
+    } else {
+        for (int i = 0; i < lines; i = i + 1) {
+            cout << endl;
+        }
+    }
+}
+
 float calculateTotalCost(float cost, float vatRate) {
     return cost + (cost * (vatRate / 100));
 }
@@ -84,6 +96,7 @@ float getCost() {
         cout << "Invalid cost. Please enter a value between 0.10 and 1,000,000." << endl;
         return getCost();
     }
+    clearConsole(true, 0);
     return cost;
 }
 
@@ -95,12 +108,14 @@ int main() {
     if (country.first.empty()) {
         return cin.eof() ? 0 : 1;
     }
+    clearConsole(true, 0);
     // cout << country.first << " VAT: " << country.second << "%" << endl;
 
     float cost = getCost();
     float totalCost = calculateTotalCost(cost, country.second);
     float costWithoutVAT = removeVAT(cost, country.second);
     cout << fixed << setprecision(2);
+
     cout << "Using your VAT of " << country.second << "% in " 
          << country.first << "," << endl;
 
