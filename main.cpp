@@ -15,6 +15,10 @@ float calculateTotalCost(float cost, float vatRate) {
     return cost + (cost * (vatRate / 100));
 }
 
+float removeVAT(float totalCost, float vatRate) {
+    return totalCost / (1 + vatRate / 100);
+}
+
 void startupBanner() {
     cout << "|------------------------------|" << endl;
     cout << "|           COSTIO             |" << endl;
@@ -95,6 +99,7 @@ int main() {
 
     float cost = getCost();
     float totalCost = calculateTotalCost(cost, country.second);
+    float costWithoutVAT = removeVAT(cost, country.second);
     cout << fixed << setprecision(2);
     cout << "Using your VAT of " << country.second << "% in " 
          << country.first << "," << endl;
@@ -102,5 +107,7 @@ int main() {
     cout << "Your total cost is " << totalCost 
          << " (" << cost * (country.second / 100) 
          << " VAT)." << endl;
+    cout << "If you want to remove the VAT, your cost is " 
+         << costWithoutVAT << "." << endl;
     return 0;
 }
