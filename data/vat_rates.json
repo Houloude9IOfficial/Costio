@@ -1,0 +1,820 @@
+{
+  "metadata": {
+    "year_fetched": 2026,
+    "attribution": "TaxAtlas.io (https://taxatlas.io) - CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "countries": [
+    {
+      "country": "Afghanistan",
+      "vat_rate": 4
+    },
+    {
+      "country": "Albania",
+      "vat_rate": 20
+    },
+    {
+      "country": "Algeria",
+      "vat_rate": 19
+    },
+    {
+      "country": "Andorra",
+      "vat_rate": 4.5
+    },
+    {
+      "country": "Angola",
+      "vat_rate": 14
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "vat_rate": 15
+    },
+    {
+      "country": "Argentina",
+      "vat_rate": 21
+    },
+    {
+      "country": "Armenia",
+      "vat_rate": 20
+    },
+    {
+      "country": "Aruba",
+      "vat_rate": 7
+    },
+    {
+      "country": "Australia",
+      "vat_rate": 10
+    },
+    {
+      "country": "Austria",
+      "vat_rate": 20
+    },
+    {
+      "country": "Azerbaijan",
+      "vat_rate": 18
+    },
+    {
+      "country": "Bahamas",
+      "vat_rate": 10
+    },
+    {
+      "country": "Bahrain",
+      "vat_rate": 10
+    },
+    {
+      "country": "Bangladesh",
+      "vat_rate": 15
+    },
+    {
+      "country": "Barbados",
+      "vat_rate": 17.5
+    },
+    {
+      "country": "Belarus",
+      "vat_rate": 20
+    },
+    {
+      "country": "Belgium",
+      "vat_rate": 21
+    },
+    {
+      "country": "Belize",
+      "vat_rate": 12.5
+    },
+    {
+      "country": "Benin",
+      "vat_rate": 18
+    },
+    {
+      "country": "Bermuda",
+      "vat_rate": 0
+    },
+    {
+      "country": "Bhutan",
+      "vat_rate": 7
+    },
+    {
+      "country": "Bolivia",
+      "vat_rate": 13
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "vat_rate": 17
+    },
+    {
+      "country": "Botswana",
+      "vat_rate": 14
+    },
+    {
+      "country": "Brazil",
+      "vat_rate": 20
+    },
+    {
+      "country": "British Virgin Islands",
+      "vat_rate": 0
+    },
+    {
+      "country": "Brunei",
+      "vat_rate": 0
+    },
+    {
+      "country": "Bulgaria",
+      "vat_rate": 20
+    },
+    {
+      "country": "Burkina Faso",
+      "vat_rate": 18
+    },
+    {
+      "country": "Burundi",
+      "vat_rate": 18
+    },
+    {
+      "country": "Cambodia",
+      "vat_rate": 10
+    },
+    {
+      "country": "Cameroon",
+      "vat_rate": 19.25
+    },
+    {
+      "country": "Canada",
+      "vat_rate": 5
+    },
+    {
+      "country": "Cape Verde",
+      "vat_rate": 15
+    },
+    {
+      "country": "Cayman Islands",
+      "vat_rate": 0
+    },
+    {
+      "country": "Central African Republic",
+      "vat_rate": 19
+    },
+    {
+      "country": "Chad",
+      "vat_rate": 18
+    },
+    {
+      "country": "Chile",
+      "vat_rate": 19
+    },
+    {
+      "country": "China",
+      "vat_rate": 13
+    },
+    {
+      "country": "Colombia",
+      "vat_rate": 19
+    },
+    {
+      "country": "Comoros",
+      "vat_rate": 10
+    },
+    {
+      "country": "Costa Rica",
+      "vat_rate": 13
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "vat_rate": 18
+    },
+    {
+      "country": "Croatia",
+      "vat_rate": 25
+    },
+    {
+      "country": "Cuba",
+      "vat_rate": 10
+    },
+    {
+      "country": "Curaçao",
+      "vat_rate": 6
+    },
+    {
+      "country": "Cyprus",
+      "vat_rate": 19
+    },
+    {
+      "country": "Czech Republic",
+      "vat_rate": 21
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "vat_rate": 16
+    },
+    {
+      "country": "Denmark",
+      "vat_rate": 25
+    },
+    {
+      "country": "Djibouti",
+      "vat_rate": 10
+    },
+    {
+      "country": "Dominican Republic",
+      "vat_rate": 18
+    },
+    {
+      "country": "Ecuador",
+      "vat_rate": 15
+    },
+    {
+      "country": "Egypt",
+      "vat_rate": 14
+    },
+    {
+      "country": "El Salvador",
+      "vat_rate": 13
+    },
+    {
+      "country": "Equatorial Guinea",
+      "vat_rate": 15
+    },
+    {
+      "country": "Eritrea",
+      "vat_rate": 4
+    },
+    {
+      "country": "Estonia",
+      "vat_rate": 24
+    },
+    {
+      "country": "Eswatini",
+      "vat_rate": 15
+    },
+    {
+      "country": "Ethiopia",
+      "vat_rate": 15
+    },
+    {
+      "country": "Federated States of Micronesia",
+      "vat_rate": 0
+    },
+    {
+      "country": "Fiji",
+      "vat_rate": 12.5
+    },
+    {
+      "country": "Finland",
+      "vat_rate": 25.5
+    },
+    {
+      "country": "France",
+      "vat_rate": 20
+    },
+    {
+      "country": "Gabon",
+      "vat_rate": 18
+    },
+    {
+      "country": "Gambia",
+      "vat_rate": 15
+    },
+    {
+      "country": "Georgia",
+      "vat_rate": 18
+    },
+    {
+      "country": "Germany",
+      "vat_rate": 19
+    },
+    {
+      "country": "Ghana",
+      "vat_rate": 20
+    },
+    {
+      "country": "Greece",
+      "vat_rate": 24
+    },
+    {
+      "country": "Grenada",
+      "vat_rate": 15
+    },
+    {
+      "country": "Guatemala",
+      "vat_rate": 12
+    },
+    {
+      "country": "Guinea",
+      "vat_rate": 18
+    },
+    {
+      "country": "Guinea-Bissau",
+      "vat_rate": 15
+    },
+    {
+      "country": "Guyana",
+      "vat_rate": 14
+    },
+    {
+      "country": "Haiti",
+      "vat_rate": 10
+    },
+    {
+      "country": "Honduras",
+      "vat_rate": 15
+    },
+    {
+      "country": "Hong Kong",
+      "vat_rate": 0
+    },
+    {
+      "country": "Hungary",
+      "vat_rate": 27
+    },
+    {
+      "country": "Iceland",
+      "vat_rate": 24
+    },
+    {
+      "country": "India",
+      "vat_rate": 18
+    },
+    {
+      "country": "Indonesia",
+      "vat_rate": 12
+    },
+    {
+      "country": "Iran",
+      "vat_rate": 9
+    },
+    {
+      "country": "Iraq",
+      "vat_rate": 0
+    },
+    {
+      "country": "Ireland",
+      "vat_rate": 23
+    },
+    {
+      "country": "Israel",
+      "vat_rate": 18
+    },
+    {
+      "country": "Italy",
+      "vat_rate": 22
+    },
+    {
+      "country": "Jamaica",
+      "vat_rate": 15
+    },
+    {
+      "country": "Japan",
+      "vat_rate": 10
+    },
+    {
+      "country": "Jordan",
+      "vat_rate": 16
+    },
+    {
+      "country": "Kazakhstan",
+      "vat_rate": 12
+    },
+    {
+      "country": "Kenya",
+      "vat_rate": 16
+    },
+    {
+      "country": "Kiribati",
+      "vat_rate": 0
+    },
+    {
+      "country": "Kosovo",
+      "vat_rate": 18
+    },
+    {
+      "country": "Kuwait",
+      "vat_rate": 0
+    },
+    {
+      "country": "Kyrgyzstan",
+      "vat_rate": 12
+    },
+    {
+      "country": "Laos",
+      "vat_rate": 10
+    },
+    {
+      "country": "Latvia",
+      "vat_rate": 21
+    },
+    {
+      "country": "Lebanon",
+      "vat_rate": 11
+    },
+    {
+      "country": "Lesotho",
+      "vat_rate": 15
+    },
+    {
+      "country": "Liberia",
+      "vat_rate": 10
+    },
+    {
+      "country": "Libya",
+      "vat_rate": 0
+    },
+    {
+      "country": "Liechtenstein",
+      "vat_rate": 8.1
+    },
+    {
+      "country": "Lithuania",
+      "vat_rate": 21
+    },
+    {
+      "country": "Luxembourg",
+      "vat_rate": 17
+    },
+    {
+      "country": "Macau",
+      "vat_rate": 0
+    },
+    {
+      "country": "Madagascar",
+      "vat_rate": 20
+    },
+    {
+      "country": "Malawi",
+      "vat_rate": 17.5
+    },
+    {
+      "country": "Malaysia",
+      "vat_rate": 8
+    },
+    {
+      "country": "Maldives",
+      "vat_rate": 8
+    },
+    {
+      "country": "Mali",
+      "vat_rate": 18
+    },
+    {
+      "country": "Malta",
+      "vat_rate": 18
+    },
+    {
+      "country": "Marshall Islands",
+      "vat_rate": 0
+    },
+    {
+      "country": "Mauritania",
+      "vat_rate": 16
+    },
+    {
+      "country": "Mauritius",
+      "vat_rate": 15
+    },
+    {
+      "country": "Mexico",
+      "vat_rate": 16
+    },
+    {
+      "country": "Moldova",
+      "vat_rate": 20
+    },
+    {
+      "country": "Monaco",
+      "vat_rate": 20
+    },
+    {
+      "country": "Mongolia",
+      "vat_rate": 10
+    },
+    {
+      "country": "Montenegro",
+      "vat_rate": 21
+    },
+    {
+      "country": "Morocco",
+      "vat_rate": 20
+    },
+    {
+      "country": "Mozambique",
+      "vat_rate": 16
+    },
+    {
+      "country": "Myanmar",
+      "vat_rate": 5
+    },
+    {
+      "country": "Namibia",
+      "vat_rate": 15
+    },
+    {
+      "country": "Nauru",
+      "vat_rate": 0
+    },
+    {
+      "country": "Nepal",
+      "vat_rate": 13
+    },
+    {
+      "country": "Netherlands",
+      "vat_rate": 21
+    },
+    {
+      "country": "New Zealand",
+      "vat_rate": 15
+    },
+    {
+      "country": "Nicaragua",
+      "vat_rate": 15
+    },
+    {
+      "country": "Niger",
+      "vat_rate": 19
+    },
+    {
+      "country": "Nigeria",
+      "vat_rate": 7.5
+    },
+    {
+      "country": "North Korea",
+      "vat_rate": 0
+    },
+    {
+      "country": "North Macedonia",
+      "vat_rate": 18
+    },
+    {
+      "country": "Norway",
+      "vat_rate": 25
+    },
+    {
+      "country": "Oman",
+      "vat_rate": 5
+    },
+    {
+      "country": "Pakistan",
+      "vat_rate": 18
+    },
+    {
+      "country": "Palau",
+      "vat_rate": 10
+    },
+    {
+      "country": "Panama",
+      "vat_rate": 7
+    },
+    {
+      "country": "Papua New Guinea",
+      "vat_rate": 10
+    },
+    {
+      "country": "Paraguay",
+      "vat_rate": 10
+    },
+    {
+      "country": "Peru",
+      "vat_rate": 18
+    },
+    {
+      "country": "Philippines",
+      "vat_rate": 12
+    },
+    {
+      "country": "Poland",
+      "vat_rate": 23
+    },
+    {
+      "country": "Portugal",
+      "vat_rate": 23
+    },
+    {
+      "country": "Puerto Rico",
+      "vat_rate": 11.5
+    },
+    {
+      "country": "Qatar",
+      "vat_rate": 0
+    },
+    {
+      "country": "Republic of the Congo",
+      "vat_rate": 18.9
+    },
+    {
+      "country": "Romania",
+      "vat_rate": 21
+    },
+    {
+      "country": "Russia",
+      "vat_rate": 22
+    },
+    {
+      "country": "Rwanda",
+      "vat_rate": 18
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "vat_rate": 17
+    },
+    {
+      "country": "Saint Lucia",
+      "vat_rate": 12.5
+    },
+    {
+      "country": "Saint Vincent and the Grenadines",
+      "vat_rate": 16
+    },
+    {
+      "country": "Samoa",
+      "vat_rate": 15
+    },
+    {
+      "country": "San Marino",
+      "vat_rate": 0
+    },
+    {
+      "country": "São Tomé and Príncipe",
+      "vat_rate": 0
+    },
+    {
+      "country": "Saudi Arabia",
+      "vat_rate": 15
+    },
+    {
+      "country": "Senegal",
+      "vat_rate": 18
+    },
+    {
+      "country": "Serbia",
+      "vat_rate": 20
+    },
+    {
+      "country": "Seychelles",
+      "vat_rate": 15
+    },
+    {
+      "country": "Sierra Leone",
+      "vat_rate": 15
+    },
+    {
+      "country": "Singapore",
+      "vat_rate": 9
+    },
+    {
+      "country": "Slovakia",
+      "vat_rate": 23
+    },
+    {
+      "country": "Slovenia",
+      "vat_rate": 22
+    },
+    {
+      "country": "Solomon Islands",
+      "vat_rate": 0
+    },
+    {
+      "country": "Somalia",
+      "vat_rate": 5
+    },
+    {
+      "country": "South Africa",
+      "vat_rate": 15
+    },
+    {
+      "country": "South Korea",
+      "vat_rate": 10
+    },
+    {
+      "country": "South Sudan",
+      "vat_rate": 18
+    },
+    {
+      "country": "Spain",
+      "vat_rate": 21
+    },
+    {
+      "country": "Sri Lanka",
+      "vat_rate": 18
+    },
+    {
+      "country": "Sudan",
+      "vat_rate": 17
+    },
+    {
+      "country": "Suriname",
+      "vat_rate": 10
+    },
+    {
+      "country": "Sweden",
+      "vat_rate": 25
+    },
+    {
+      "country": "Switzerland",
+      "vat_rate": 8.1
+    },
+    {
+      "country": "Syria",
+      "vat_rate": 0
+    },
+    {
+      "country": "Taiwan",
+      "vat_rate": 5
+    },
+    {
+      "country": "Tajikistan",
+      "vat_rate": 15
+    },
+    {
+      "country": "Tanzania",
+      "vat_rate": 18
+    },
+    {
+      "country": "Thailand",
+      "vat_rate": 7
+    },
+    {
+      "country": "Timor-Leste",
+      "vat_rate": 2.5
+    },
+    {
+      "country": "Togo",
+      "vat_rate": 18
+    },
+    {
+      "country": "Tonga",
+      "vat_rate": 15
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "vat_rate": 12.5
+    },
+    {
+      "country": "Tunisia",
+      "vat_rate": 19
+    },
+    {
+      "country": "Turkey",
+      "vat_rate": 20
+    },
+    {
+      "country": "Turkmenistan",
+      "vat_rate": 15
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "vat_rate": 0
+    },
+    {
+      "country": "Tuvalu",
+      "vat_rate": 0
+    },
+    {
+      "country": "Uganda",
+      "vat_rate": 18
+    },
+    {
+      "country": "Ukraine",
+      "vat_rate": 20
+    },
+    {
+      "country": "United Arab Emirates",
+      "vat_rate": 5
+    },
+    {
+      "country": "United Kingdom",
+      "vat_rate": 20
+    },
+    {
+      "country": "United States",
+      "vat_rate": 0
+    },
+    {
+      "country": "Uruguay",
+      "vat_rate": 22
+    },
+    {
+      "country": "Uzbekistan",
+      "vat_rate": 12
+    },
+    {
+      "country": "Vanuatu",
+      "vat_rate": 15
+    },
+    {
+      "country": "Venezuela",
+      "vat_rate": 16
+    },
+    {
+      "country": "Vietnam",
+      "vat_rate": 10
+    },
+    {
+      "country": "Yemen",
+      "vat_rate": 5
+    },
+    {
+      "country": "Zambia",
+      "vat_rate": 16
+    },
+    {
+      "country": "Zimbabwe",
+      "vat_rate": 15
+    }
+  ]
+}

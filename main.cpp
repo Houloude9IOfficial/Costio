@@ -1,5 +1,11 @@
 #include <iostream>
+#include <iomanip>
+#include <cmath>
 using namespace std;
+
+float calculateTotalCost(float cost, float taxRate) {
+    return cost + (cost * taxRate);
+}
 
 int startupBanner() {
     cout << "|------------------------------|" << endl;
