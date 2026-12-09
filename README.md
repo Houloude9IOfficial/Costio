@@ -1,4 +1,4 @@
-# Costio
+<h1 style="text-align: center;" align="center">Costio</h1>
 
 <div style="text-align: center;" align="center">
 <img src="preview.gif" alt="Costio Preview" align="center" width="400" style="border-radius: 10px;"/>
