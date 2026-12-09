@@ -1,3 +1,6 @@
+// Script built by Nicolas H.
+// 9th Dec 2026.
+
 #include <iostream>
 #include <iomanip>
 #include <cmath>
