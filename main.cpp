@@ -74,7 +74,7 @@ pair<string, double> selector() {
 
 float getCost() {
     float cost;
-    cout << "Enter thte cost of the product or service: ";
+    cout << "Enter the cost of the product or service: ";
     cin >> cost;
     if (cost < 0.10 || cost > 1000000) {
         cout << "Invalid cost. Please enter a value between 0.10 and 1,000,000." << endl;
