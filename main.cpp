@@ -8,15 +8,16 @@
 #include <utility>
 using namespace std;
 
-float calculateTotalCost(float cost, float taxRate) {
-    return cost + (cost * taxRate);
+float calculateTotalCost(float cost, float vatRate) {
+    return cost + (cost * (vatRate / 100));
 }
 
 void startupBanner() {
     cout << "|------------------------------|" << endl;
     cout << "|           COSTIO             |" << endl;
-    cout << "| Total Cost & Tax Calculator  |" << endl;
+    cout << "|       Vat Calculator         |" << endl;
     cout << "|------------------------------|" << endl;
+    cout << endl << endl << endl << endl;
 }
 
 // This function was generated solely by AI.
@@ -47,7 +48,7 @@ pair<string, double> selector() {
         cout << i + 1 << ". " << country["country"].asString() << endl;
     }
 
-    cout << attribution << endl;
+    cout << attribution << endl << endl << endl;
     while (true) {
         cout << "Select a country (1-" << countryCount << "): ";
         string input;
@@ -68,6 +69,17 @@ pair<string, double> selector() {
     }
 }
 
+float getCost() {
+    float cost;
+    cout << "Enter thte cost of the product or service: ";
+    cin >> cost;
+    if (cost < 0.10 || cost > 1000000) {
+        cout << "Invalid cost. Please enter a value between 0.10 and 1,000,000." << endl;
+        return getCost();
+    }
+    return cost;
+}
+
 int main() {
     cout << "Loading program..." << endl << endl << endl << endl;
     startupBanner();
@@ -76,6 +88,16 @@ int main() {
     if (country.first.empty()) {
         return cin.eof() ? 0 : 1;
     }
-    cout << country.first << " VAT: " << country.second << "%" << endl;
+    // cout << country.first << " VAT: " << country.second << "%" << endl;
+
+    float cost = getCost();
+    float totalCost = calculateTotalCost(cost, country.second);
+    cout << fixed << setprecision(2);
+    cout << "Using your VAT of " << country.second << "% in " 
+         << country.first << "," << endl;
+
+    cout << "Your total cost is " << totalCost 
+         << " (" << cost * (country.second / 100) 
+         << " VAT)." << endl;
     return 0;
 }
